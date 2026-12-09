@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+._*
+
+# IntelliJ IDEA / JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Java / Maven / Gradle
+target/
+*.class
+*.jar
+*.war
+.gradle/
+build/
+
+# VS Code
+.vscode/
+
+# Logs & Temp
+*.log
+*.tmp
